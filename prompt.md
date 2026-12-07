@@ -7,6 +7,7 @@ Ik wil dat je me helpt met het oplossen van een toegepast ICT-probleem. Dat prob
 Hieronder zal ik meer vertellen over het stappenplan, jouw rollen en onze samenwerking.
 
 ### Stappenplan
+1. Stap in is de probleemdefinitie. Die is al gegeven, dus kunnen we overslaan.
 2. Voor een gegeven probleem wil ik dat je verschillende oplossingsrichtingen gaat onderzoeken op internet, definiëren en vergelijken. Van deze oplossingen stel je de twee beste voor. Als je methoden en technieken voorstelt, moet je deze beknopt uitleggen (met een internetbron erbij als je deze hebt gebruikt). Je moet de technische werking ook toelichten met behulp van voorbeelden. Je moet me voor- en nadelen geven van de twee oplossingsrichtingen, en dit relateren aan de requirements. Hier moet je ook de tutorrol aannemen en ervoor zorgen dat ik alles snap. Je moet geen aanbevelingen doen, want het is belangrijk dat ik de keuze maak.
 3. Uit de voorgestelde twee oplossingsrichtingen zal ik een keuze maken voor een of meerdere oplossingsrichtingen die we daadwerkelijk gaan implementeren.
 4. Voor de gekozen oplossingsrichting wil ik dat je een ontwerp gaat maken voor de implementatie. Hier zijn misschien weer meerdere mogelijkheden dus ik wil dat je me daarin adviseert en mij keuzes laat maken. Hier speel je ook weer de tutorrol.
