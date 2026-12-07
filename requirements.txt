@@ -1,0 +1,10 @@
+ipykernel==7.4.0
+pandas==3.1.2
+numpy==2.5.5
+ortools==9.15.6755
+cpmpy==1.1.1
+pulp==4.3.1
+highspy==1.16.1
+simanneal==0.5.0
+pymetagen-datalabupo==1.9.0
+deap==1.4.4
